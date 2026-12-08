@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Studio website and contact form
+    url: https://k-one-it-solutions-website.erictshivhinda.workers.dev/contact/
+    about: Project enquiries, quotes and consulting.
+  - name: Email the studio
+    url: mailto:erictshivhinda@gmail.com
+    about: Private questions, including security reports.

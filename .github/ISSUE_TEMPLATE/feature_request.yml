@@ -1,0 +1,42 @@
+name: Feature request
+description: A problem worth solving, or a capability that is missing.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem first, then the solution you have in mind. Large changes need agreement before code is written.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you hitting?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: size
+    attributes:
+      label: How large is this?
+      options:
+        - Small: docs, copy or a single function
+        - Medium: one feature across a few files
+        - Large: new system, service or dependency
+    validations:
+      required: true
+  - type: checkboxes
+    id: fit
+    attributes:
+      label: Fit
+      options:
+        - label: I checked that this is not already possible or already requested.
+          required: true
