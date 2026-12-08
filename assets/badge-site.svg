@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="56" viewBox="0 0 220 56" role="img" aria-label="Live site">
+  <rect width="220" height="56" rx="28" fill="#2b4eff"/>
+  <circle cx="56" cy="28" r="5" fill="#6ee7b7">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="74" y="34" font-family="'JetBrains Mono',Consolas,monospace" font-size="14" letter-spacing="2" fill="#ffffff">LIVE SITE</text>
+</svg>
